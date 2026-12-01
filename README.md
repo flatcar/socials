@@ -16,18 +16,16 @@
 
 # Socials
 
-This repository aims to facilitate review of Flatcar content before social networks publishing. This is strongly inspired from: https://github.com/sre-france/antenna
+This repository used to be where we reviewed posts for Flatcar's social accounts before publishing them, inspired by https://github.com/sre-france/antenna. The [published](./published) folder keeps an archive of the posts reviewed that way.
 
 ### To propose content
 
-To propose content:
-1. Sign-in into GitHub
-2. Open an issue on this repository using: [New Content](https://github.com/flatcar/socials/issues/new/choose) issue type
-3. Add a title to this issue (this is just for referencing purpose, this will not be in the final content)
-4. Optional: By default all platforms ('mastodon', 'X', 'bluesky') are targeted. Remove a label if you want to skip a platform.
-5. Submit the issue with the "Create" button
+We now review posts on the Flatcar Discord, in a channel for maintainers.
 
-Then what? An automatic workflow will create a [pull request)](https://github.com/flatcar/socials/pulls) and the Flatcar maintainers team will review this content. If the content is approved, it will be published.
+- **Maintainers:** post your draft in **#💬socials-review**, with any link you'd like attached. Please keep it under 280 characters so it fits on X. Once other maintainers approve it with emoji reactions, it's published on Mastodon, Bluesky and X.
+- **Everyone else:** share your idea on the [Flatcar Discord](https://discord.gg/PMYjFUsJyq) or at [Office Hours](https://github.com/flatcar/Flatcar/discussions/categories/flatcar-office-hours), and a maintainer will take it to review.
+
+Please don't open new content issues here, as this repository is no longer used for reviews.
 
 ### A Flatcar Container Linux project
 
